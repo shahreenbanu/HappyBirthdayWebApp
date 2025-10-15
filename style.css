@@ -1,0 +1,55 @@
+body {
+    background: linear-gradient(135deg, #ffe6f0, #e6f0ff);/*applies a background */
+    font-family: 'Poppins', sans-serif; /* sets the font style */
+    height:100vh; /* sets the height */
+    display: flex; /* enables flexbox, a layout tool to easily center things*/
+    justify-content: center; /*centers content horizontally*/
+    align-items: center; /*centers content vertically*/
+    margin: 0; /*removes default browser margins*/
+}
+
+.card {
+    background: white;
+    border-radius: 2rem;/* rounds the corners to make it look soft*/
+    padding: 2rem 3rem; /*adds space inside the card*/
+    text-align: center;/*centers all the text*/
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);/*adds a drop shadow under the card*/
+    max-width: 450px;/* sets the width*/
+}
+
+h1 {
+    color: #ff66b3;/*sets the color*/
+    font-size: 1.8rem;/*makes it bigger than normal text*/
+    margin-bottom: 1rem;/*adds come space below the heading*/
+}
+
+p {
+    color: #555;/*sets the color*/
+    font-size: 1rem;/*standard size for normal text*/
+    margin-bottom: 1.5rem;/*extra space between paragraph and button*/
+}
+
+button {
+    background: #ffb6c1;/*applies a background */
+    border: none;/*has no border*/
+    padding: 0.7rem 1.5rem;/*makes the button bigger*/
+    border-radius: 1.5rem;/* rounds the corners to make it look soft*/
+    color: white;/*sets the color*/
+    font-size: 1rem;/*standard size for normal text*/
+    cursor: pointer;/*changes cursor to a hand on hover*/
+    transition: 0.3s;/*makes hover color change smooth*/
+}
+
+button:hover { /*when you hover over the button, the color changes*/
+    background: #ff99cc;/*applies a background */
+}
+
+.hidden {
+    display: none; /*makes any element with the hidden class invisible on page load*/
+}
+
+img {
+    width: 350px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
